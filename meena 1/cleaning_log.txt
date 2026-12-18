@@ -1,0 +1,3 @@
+Original rows: 23
+Cleaned rows: 20
+Duplicates removed: 3

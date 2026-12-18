@@ -1,0 +1,21 @@
+OrderID,OrderDate,MemberID,ProductID,Quantity,Discount,PaymentMode,Status,ProductName,Category,UnitPrice,UnitCost,MemberName,Branch,PlanType,OrderMonth,GrossAmount,DiscountAmount,NetRevenue,TotalCost,Profit,OrderTier,RevenueFlag
+3001,2026-03-02,G01,F01,2,0.1,UPI,Delivered,Whey Protein 1kg,Supplements,2400,1450,Kavin Raj,Adyar,Annual,2026-03,4800,480.0,4320.0,2900,1420.0,High,Active
+3002,2026-03-03,G02,F04,2,0.0,Card,Delivered,Creatine Pack,Supplements,1400,800,Swathi M,Anna Nagar,Quarterly,2026-03,2800,0.0,2800.0,1600,1200.0,Medium,Active
+3003,2026-03-05,G03,F03,2,0.0,Cash,Delivered,Resistance Bands,Gear,650,320,Deepak S,Velachery,Monthly,2026-03,1300,0.0,1300.0,640,660.0,Low,Active
+3004,2026-03-06,G04,F01,2,0.05,Net Banking,Pending,Whey Protein 1kg,Supplements,2400,1450,Lakshmi V,T Nagar,Annual,2026-03,4800,240.0,4560.0,2900,1660.0,High,Active
+3005,2026-03-08,G01,F04,2,0.0,UPI,Delivered,Creatine Pack,Supplements,1400,800,Kavin Raj,Adyar,Annual,2026-03,2800,0.0,2800.0,1600,1200.0,Medium,Active
+3006,2026-03-10,G03,F02,2,0.0,Cash,Cancelled,Yoga Mat Pro,Gear,1100,580,Deepak S,Velachery,Monthly,2026-03,2200,0.0,2200.0,1160,1040.0,Medium,Lost
+3007,2026-03-12,G05,F01,1,0.1,Net Banking,Delivered,Whey Protein 1kg,Supplements,2400,1450,Harish K,Adyar,Quarterly,2026-03,2400,240.0,2160.0,1450,710.0,Medium,Active
+3008,2026-03-14,G06,F02,2,0.0,Card,Delivered,Yoga Mat Pro,Gear,1100,580,Nandini R,Velachery,Monthly,2026-03,2200,0.0,2200.0,1160,1040.0,Medium,Active
+3009,2026-03-16,G01,F05,3,0.05,UPI,Delivered,Steel Shaker,Gear,450,200,Kavin Raj,Adyar,Annual,2026-03,1350,67.5,1282.5,600,682.5,Low,Active
+3010,2026-03-18,G02,F01,1,0.0,Cash,Returned,Whey Protein 1kg,Supplements,2400,1450,Swathi M,Anna Nagar,Quarterly,2026-03,2400,0.0,2400.0,1450,950.0,Medium,Lost
+3011,2026-03-20,G04,F04,2,0.0,Net Banking,Delivered,Creatine Pack,Supplements,1400,800,Lakshmi V,T Nagar,Annual,2026-03,2800,0.0,2800.0,1600,1200.0,Medium,Active
+3012,2026-03-22,G05,F03,3,0.1,UPI,Delivered,Resistance Bands,Gear,650,320,Harish K,Adyar,Quarterly,2026-03,1950,195.0,1755.0,960,795.0,Medium,Active
+3013,2026-03-24,G03,F04,1,0.0,Card,Delivered,Creatine Pack,Supplements,1400,800,Deepak S,Velachery,Monthly,2026-03,1400,0.0,1400.0,800,600.0,Low,Active
+3014,2026-03-26,G06,F01,2,0.1,Net Banking,Pending,Whey Protein 1kg,Supplements,2400,1450,Nandini R,Velachery,Monthly,2026-03,4800,480.0,4320.0,2900,1420.0,High,Active
+3015,2026-03-27,G02,F02,2,0.0,Cash,Delivered,Yoga Mat Pro,Gear,1100,580,Swathi M,Anna Nagar,Quarterly,2026-03,2200,0.0,2200.0,1160,1040.0,Medium,Active
+3016,2026-03-28,G01,F01,2,0.15,Card,Cancelled,Whey Protein 1kg,Supplements,2400,1450,Kavin Raj,Adyar,Annual,2026-03,4800,720.0,4080.0,2900,1180.0,High,Lost
+3017,2026-03-30,G04,F03,4,0.0,Net Banking,Delivered,Resistance Bands,Gear,650,320,Lakshmi V,T Nagar,Annual,2026-03,2600,0.0,2600.0,1280,1320.0,Medium,Active
+3018,2026-04-01,G05,F01,3,0.1,UPI,Delivered,Whey Protein 1kg,Supplements,2400,1450,Harish K,Adyar,Quarterly,2026-04,7200,720.0,6480.0,4350,2130.0,High,Active
+3019,2026-04-02,G03,F02,2,0.0,Net Banking,Pending,Yoga Mat Pro,Gear,1100,580,Deepak S,Velachery,Monthly,2026-04,2200,0.0,2200.0,1160,1040.0,Medium,Active
+3020,2026-04-03,G06,F04,2,0.0,Card,Delivered,Creatine Pack,Supplements,1400,800,Nandini R,Velachery,Monthly,2026-04,2800,0.0,2800.0,1600,1200.0,Medium,Active

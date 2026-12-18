@@ -1,0 +1,5 @@
+,PaymentMode,Orders,Percentage_Share
+0,Card,5,25.0
+1,Cash,4,20.0
+2,Net Banking,6,30.0
+3,UPI,5,25.0
